@@ -18,7 +18,7 @@ const ApiProducts = () => {
       try {
         const responses = await Promise.all(
           API_CATEGORIES.map((category) =>
-            fetch(`https://dummyjson.com/products/category/${category}?limit=4`, {
+            fetch(`https://dummyjson.com/products/category/${category}?limit=10`, {
               signal: controller.signal
             }).then((response) => {
               if (!response.ok) throw new Error("The sample catalog is temporarily unavailable.");
@@ -61,12 +61,12 @@ const ApiProducts = () => {
       <div className="mx-auto max-w-7xl">
         <div className="mb-6 flex flex-wrap items-end justify-between gap-3">
           <div>
-            <p className="text-xs font-bold uppercase tracking-[0.2em] text-purple-600">Live API demo</p>
+            <p className="text-xs font-bold uppercase tracking-[0.2em] text-purple-600">Live demo products</p>
             <h2 className="mt-1 text-2xl font-bold text-slate-900 md:text-3xl">Explore more styles</h2>
-            <p className="mt-1 max-w-2xl text-sm text-slate-500">Extra sample products loaded from a free public REST API. These are demo listings, not confirmed Folly inventory.</p>
+            <p className="mt-1 max-w-2xl text-sm text-slate-500">Extra sample products loaded from the public folly stocks. These are demo products, not confirmed Folly inventory.</p>
           </div>
-          <a href="https://dummyjson.com/docs/products" target="_blank" rel="noreferrer" className="inline-flex items-center gap-1 text-sm font-semibold text-purple-700 hover:underline">
-            API documentation <ArrowUpRight className="h-4 w-4" />
+          <a  href="tel+8021289677" target="_blank" rel="noreferrer" className="inline-flex items-center gap-1 text-sm font-semibold text-purple-700 hover:underline">
+             CONSULT FOLLY<ArrowUpRight className="h-4 w-4" />
           </a>
         </div>
 
@@ -94,7 +94,7 @@ const ApiProducts = () => {
             ))}
           </div>
         )}
-        <p className="mt-5 text-xs text-slate-400">Powered by DummyJSON. Its product data and simulated operations are for prototyping; the API does not create real orders or reserve real stock.</p>
+        <p className="mt-5 text-xs text-slate-400">Powered by Folly Ventures. Its products data and simulated operations are for prototyping; the products does not mean real orders or reserve real stock.</p>
       </div>
     </section>
   );
