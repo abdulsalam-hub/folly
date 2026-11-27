@@ -24,7 +24,7 @@ const Footer = () => {
         </div>
       </div>
       <div className="border-t border-white/10 px-5 py-4 text-center text-xs text-slate-500">
-        © {new Date().getFullYear()} Folly Market. All rights reserved.
+        © {new Date().getFullYear()} Folly Ventures & abdulsalamdevhub. All rights reserved.
       </div>
     </footer>
   );
